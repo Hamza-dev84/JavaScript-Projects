@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    margin: auto;
+    border: 2px solid white;
+    border-radius: 25px;
+    padding: 40px;
+    background-color: #1F7A8C;
+}
+
+.card .search {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.search input {
+    width: 30vw;
+    margin: 5px;
+    outline: none;
+    border-radius: 16px;
+    padding: 10px 14px;
+    font-size: 15px;
+    border: 1px solid white;
+}
+
+.search button {
+    width: 5vw;
+    height: 5vw;
+    border-radius: 50%;
+    border: 1px solid white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.container2{
+    display: none;
+}
+
+.weather {
+    text-align: center;
+}
+
+.weather img {
+    width: 10vw;
+    cursor: pointer;
+
+}
+
+.temperature h1, 
+.city h1{
+    font-size: 35px;
+    text-align: center;
+    margin: 20px;
+}
+
+
+.details{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.details .humidity .icon,
+.details .wind .icon{
+    font-size: 40px;
+    cursor: pointer;
+}

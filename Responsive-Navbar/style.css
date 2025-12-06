@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(193, 186, 186, 0.128);
+    color: white;
+    width: 100vw;
+    height: 10vh;
+    position: fixed;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 18px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    font-size: 16px;
+    transition: all 0.3s ease-in;
+    padding: 8px 15px;
+    border-radius: 10px;
+}
+
+nav ul li a:hover {
+    color: black;
+    background-color: white;
+}
+
+header .menu-bar {
+    font-size: 18px;
+    cursor: pointer;
+    display: none;
+}
+
+@media screen and (max-width: 700px) {
+
+    /* nav{
+        position: absolute;
+        top: 30px;
+        right: 0;
+        width: 50vw;
+        background-color: rgba(0, 0, 0, 0.9);
+        transition: top 0.4s ease-in-out;
+        z-index: 999;
+    } */
+
+    nav .active{
+        top: 10vh;
+    }
+
+    /* nav ul {
+        display: none;
+    } */
+
+    header nav ul {
+        display: flex;
+    }
+
+header .menu-bar {
+    display: block;
+}
+
+header nav .active{
+    position: absolute;
+    height: 400px;
+    top: 56px;
+    right: 0;
+    width: 50vw;
+    background-color: rgba(193, 186, 186, 0.128);
+    transition: all 0.4s ease-in;
+}
+
+header nav ul {
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.4s ease-in;
+}
+
+header nav ul li {
+    margin: 20px;
+}
+}
